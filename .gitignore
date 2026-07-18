@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+design2-agentic-prototype/.venv/
+
+# Python cache files
+**/__pycache__/
+**/*.pyc
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Agent customizations
+.agents/
+
+# Evaluation results
+design2-agentic-prototype/eval_results.json
